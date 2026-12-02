@@ -1,0 +1,12 @@
+[
+    {
+        "titre":"Servio",
+        "status":0,
+        "definition":"Servio is a volunteering platform in Morocco that connects volunteers with organizations, in Arabic and Amazigh."
+    },
+     {
+        "titre":"Caffe Chaabane",
+        "status": 1,
+        "definition":" Café Chaabane is a modern platform that showcases the café, its menu, products, and services, offering customers a simple and enjoyable experience."
+    }
+]
